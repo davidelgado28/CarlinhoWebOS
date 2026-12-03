@@ -39,7 +39,7 @@ class VirtualFileSystem {
         name: "welcome.txt",
         type: "file",
         mime: "text/plain",
-        content: "Bem-vindo ao Carlinho WebOS.\nSeus arquivos ficam salvos neste navegador.",
+        content: "Bem-vindo ao Carlinho WebOS.\nSeus arquivos ficam salvos somente neste navegador.",
         updatedAt: now,
       },
       "/hello.py": {
